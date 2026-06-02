@@ -1,0 +1,5 @@
+export const productUrl = "http://localhost:8000/api"
+export const imageUrl = "http://localhost:8000"
+export const adminUrl = "http://localhost:8000/admin"
+export const emailUrl = "http://localhost:8000/email"
+export const cartUrl = "http://localhost:8000/cart"
